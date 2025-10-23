@@ -1,0 +1,299 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+  
+ 
+ 
+}
+
+body {
+  background-color: #1e415e;
+  color: #fff;
+   width: 1600px;
+  height: 1000px;
+}
+
+
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e415e;
+  padding: 20px 0px;
+
+}
+
+.logo img {
+  height:110px;
+   margin-left: 250px;
+ 
+}
+
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #021022;
+  padding: 20px 10px;
+  border-radius: 6px;
+    margin-right: 20px;
+ 
+}
+
+
+.donateBotton {
+  background: linear-gradient(to bottom, #f9ce56, #f4b400);
+  border: 1px solid #d3a700;
+  color: #333;
+  font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+  margin-left: 470px;
+}
+
+
+.searchBox {
+  display: flex;
+  background-color: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  
+  
+
+}
+
+.searchBox input {
+  border: none;
+  padding: 12px 8px;
+  outline: none;
+  width: 220px;
+
+}
+
+.goBotton {
+  background: linear-gradient(to bottom, #4b7cb9, #274875);
+  border: none;
+  color: #fff;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-weight: bold;
+  
+}
+
+
+.socialize {
+  color: #fff;
+  background-color: #021022;
+  padding: 7px 10px;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+
+
+.mainNav {
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(to bottom, #4b7cb9, #274875);
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 20px auto;
+  width: 80%;
+  max-width: 1500px;
+  margin-left: 300px;
+}
+
+.mainNav a {
+  flex: 1;
+  text-align: center;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  font-weight: 500;
+  border-right: 1px solid #345f9a;
+  background: linear-gradient(to bottom, #3a6dac, #2a5685);
+ 
+  
+}
+
+.mainNav a:first-child {
+  border-left: 1px solid #345f9a;
+}
+
+
+
+.hero {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 50px;
+  position: relative;
+  width: 1600px;
+  height: 300px;
+}
+
+.heroText h2 {
+  color: #ffd43b;
+  font-weight: bold;
+  line-height: 1.6em;
+   margin-left: 250px;
+}
+
+.heroText p {
+  margin-top: 10px;
+  color: #d9e7f2;
+  margin-left: 250px;
+}
+
+.heroImage{
+  width: 1380px;
+  height: 500px;
+  position: absolute;
+  top: 700px;
+  left: 805px;
+  
+}
+
+
+.newSection {
+  display: flex;
+  justify-content:  center;
+  gap: 40px;
+  padding: 20px 10px;
+  background-color: #f8f9fa;
+  border-top: 3px solid #aac4d1;
+  border-bottom: 3px solid #aac4d1;
+  position: relative;
+  height: 300px;
+  width: 1330px;
+  margin-left: 270px;
+  
+}
+
+
+.column {
+  
+  position: relative;
+}
+
+
+.column h3 {
+  font-size: 1.4rem;
+  color: #3a3a3a;
+  border-bottom: 2px solid #aac4d1;
+  
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+  
+   border-top: 4px solid #1175a7;
+   padding-top: 20px;
+}
+
+.more {
+  float: right;
+  font-size: 0.9rem;
+  color: #719fc3;
+  cursor: pointer;
+}
+
+
+.news ul {
+  list-style: none;
+  padding: 0;
+}
+
+.news li {
+  margin: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 5px;
+}
+
+.news li span {
+  color: #666;
+  margin-right: 8px;
+  font-size: 0.9rem;
+}
+
+.news li a {
+  color: #2a6db0;
+  text-decoration: none;
+}
+
+
+
+
+.usePython p {
+  margin: 10px 0;
+  color: #333;
+border-bottom: 2px solid #aac4d1;
+}
+ .usePython a{color: #1e5e96;
+  text-decoration: none;
+  font-weight: 500}
+
+
+.tag {
+  background-color: #e6ecf1;
+  color: #2a6db0;
+  padding: 3px 8px;
+  margin: 2px;
+  border-radius: 3px;
+  display: inline-block;
+  font-size: 0.85rem;
+}
+
+.footer {
+  background: linear-gradient(to bottom, #204b6d, #2d5981);
+  color: #a5c3de;
+  text-align: center;
+  padding: 20px 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 14px;
+}
+
+
+.footerTop {
+  display: flex;
+  justify-content: center;
+  gap: 40px; 
+  margin-bottom: 10px;
+}
+
+.footerTop a {
+  color: #a5c3de;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+
+.statusDot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #00c000;
+  border-radius: 50%;
+  margin-left: 4px;
+}
+ 
+.footerBottom {
+  font-size: 13px;
+  color: #9cb6cf;
+}
+
+.footerBottom a {
+  color: #a5c3de;
+  text-decoration: none;
+  border-bottom:1px dashed #a5c3de;
+ 
+}
+
+
+
+
